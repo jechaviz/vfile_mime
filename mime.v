@@ -314,6 +314,21 @@ pub fn from_extension(name string) ?string {
 		'ods' { 'application/vnd.oasis.opendocument.spreadsheet' }
 		'odp' { 'application/vnd.oasis.opendocument.presentation' }
 		'zip' { 'application/zip' }
+		'gz', 'tgz' { 'application/gzip' }
+		'tar' { 'application/x-tar' }
+		'7z' { 'application/x-7z-compressed' }
+		'rar' { 'application/vnd.rar' }
+		'bmp' { 'image/bmp' }
+		'ico' { 'image/x-icon' }
+		'svg' { 'image/svg+xml' }
+		'mp3' { 'audio/mpeg' }
+		'wav' { 'audio/wav' }
+		'flac' { 'audio/flac' }
+		'ogg', 'oga' { 'audio/ogg' }
+		'm4a' { 'audio/mp4' }
+		'avi' { 'video/x-msvideo' }
+		'mov' { 'video/quicktime' }
+		'mkv' { 'video/x-matroska' }
 		else { none }
 	}
 }
